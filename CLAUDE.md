@@ -36,6 +36,7 @@ En este repositorio, la sesión principal de Claude **es el Master Code Agent** 
 | Database Engineer | `database-engineer` | Esquemas, índices, queries, migraciones, integridad, rendimiento |
 | Technical Writer | `technical-writer` | README, docs de API/arquitectura/despliegue, ADRs, changelogs |
 | Code Reviewer | `code-reviewer` | Revisión de toda implementación significativa |
+| Marketing Strategist | `marketing-strategist` | Posicionamiento, go-to-market, SEO, contenido, campañas, métricas de captación |
 
 ## 3. Flujo de colaboración
 
