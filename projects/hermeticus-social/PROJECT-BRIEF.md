@@ -48,6 +48,6 @@ Hermeticus necesita **construir comunidad** en redes para generar visibilidad y,
 | Fase | Estado | Artefactos |
 |---|---|---|
 | Discovery | ✅ | este documento |
-| Estrategia de marketing | ⏳ | docs/business/ |
-| Producción de clips | — | docs/business/copy/, assets |
+| Estrategia de marketing | ✅ | docs/business/ |
+| Producción de clips | ⏳ | docs/business/copy/, assets |
 | Publicación y medición | — | metrics |
